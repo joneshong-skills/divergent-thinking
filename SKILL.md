@@ -1,17 +1,10 @@
 ---
 name: divergent-thinking
-description: >-
-  This skill should be used when the user asks to "give me inspiration", "think outside the box",
-  "out of box thinking", "跳脫框架", "不要侷限在現有專案", "bigger picture", "wider perspective",
-  "給我靈感", "更大的視角", "幫我發散思考", "what else could this mean",
-  wants divergent analysis of research/projects/technologies,
-  or when the user explicitly says not to limit thinking to their current context.
-  This is the OPPOSITE of brainstorming (which converges to a design doc).
-  This skill DIVERGES — expanding from input material into broader patterns, provocative
-  questions, cross-domain analogies, and paradigm shifts.
+description: "thinking, divergent, box, give, inspiration, think, outside, 跳脫框架, 不要侷限在現有專案, 給我靈感, 更大的視角"
 version: 0.1.0
 tools: Read, Glob, Grep, WebSearch, WebFetch
 argument-hint: "<topic, research result, or material to think divergently about>"
+disable-model-invocation: true
 ---
 
 # Divergent Thinking — Lateral Insight Engine
