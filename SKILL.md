@@ -4,7 +4,6 @@ description: "thinking, divergent, box, give, inspiration, think, outside, 跳�
 version: 0.1.0
 tools: Read, Glob, Grep, WebSearch, WebFetch
 argument-hint: "<topic, research result, or material to think divergently about>"
-disable-model-invocation: true
 ---
 
 # Divergent Thinking — Lateral Insight Engine
